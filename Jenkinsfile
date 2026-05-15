@@ -49,7 +49,7 @@ pipeline {
                 docker run -d \
                   --name react-container \
                   -p 80:80 \
-                  react-app
+                  $DEV_IMAGE:$BUILD_NUMBER
                 '''
             }
         }
